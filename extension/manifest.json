@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Profile HTML Sender",
+  "version": "1.0",
+  "description": "Send LinkedIn & Instagram profile HTML to backend",
+  "permissions": ["tabs", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+
